@@ -1,4 +1,4 @@
-# LA-2--SUBMISSION
+ju# LA-2--SUBMISSION
 RBU Lost &amp; Found – a responsive Bootstrap 5 web app UI for reporting, searching and claiming lost/found items on the RBU campus. Figma prototype + HTML/CSS/Bootstrap implementation. LA-II Mini Project, B.Tech CSE.
 
 # RBU Lost & Found
@@ -38,3 +38,10 @@ Lost belongings on campus (ID cards, bottles, books, chargers, keys) are usually
 
 - Figma Prototype: https://www.figma.com/design/atAr8dWPeHHL5TbRBbW4Hv/Untitled?node-id=0-1&t=gv9sMK8DUikZnMcg-1
 - Wireframes and the interactive prototype were built in one Figma session.
+
+## Project Report
+
+The project report (Word document) contains screenshots of the Figma design and the final website, along with the details of all team members.
+
+📄:-
+https://drive.google.com/file/d/13W0QrrkhU-O-YzKxkXly5rh1O5Ss38A8/view?usp=drivesdk
